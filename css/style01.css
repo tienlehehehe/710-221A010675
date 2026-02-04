@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  background: #007bff;
+  color: white;
+  padding: 15px;
+}
+
+.search-bar {
+  margin: 20px;
+}
+
+.search-bar input {
+  padding: 8px;
+  width: 200px;
+}
+
+.search-bar button {
+  padding: 8px 12px;
+  margin-left: 5px;
+}
+
+.product-list {
+  display: grid;
+  gap: 15px;
+  padding: 20px;
+  justify-content: center;
+}
+
+/* Mobile: 2 cột */
+@media (max-width: 600px) {
+  .product-list {
+    grid-template-columns: repeat(2, 150px);
+  }
+}
+
+/* Desktop: 4 cột */
+@media (min-width: 601px) {
+  .product-list {
+    grid-template-columns: repeat(4, 150px);
+  }
+}
+
+.product {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
